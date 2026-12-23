@@ -1,4 +1,4 @@
-![whoami](./img/whoami.svg?v=2)
+![whoami](./img/whoami.svg?v=3)
 
 ![What I Do](./img/what-i-do.svg?v=2)
 
