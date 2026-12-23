@@ -1,8 +1,8 @@
-![whoami](./img/whoami.svg?v=4)
+![whoami](./img/whoami.svg?v=5)
 
-![What I Do](./img/what-i-do.svg?v=4)
+![What I Do](./img/what-i-do.svg?v=5)
 
-![Tech Stack](./img/tech-stack.svg?v=3)
+![Tech Stack](./img/tech-stack.svg?v=4)
 
 
 
