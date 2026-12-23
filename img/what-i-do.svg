@@ -1,11 +1,11 @@
-<svg fill="none" viewBox="0 0 800 330" width="800" height="330" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" viewBox="0 0 800 300" width="800" height="300" xmlns="http://www.w3.org/2000/svg">
     <foreignObject width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml">
             <style>
                 * { margin: 0; padding: 0; box-sizing: border-box; }
                 .container {
                     width: 800px;
-                    height: 330px;
+                    height: 300px;
                     background: linear-gradient(135deg, #101820 0%, #1F3A5F 100%);
                     border-radius: 10px;
                     padding: 20px 32px;
@@ -87,31 +87,27 @@
                 <div class="output">
                     <div class="line l1">
                         <span class="bullet">⏺</span>
-                        <span class="text">AI assistants/agents</span>
+                        <span class="text">Autonomous assistants, agents &amp; workflow automations</span>
                     </div>
                     <div class="line l2">
                         <span class="bullet">⏺</span>
-                        <span class="text">AI enabled federated data-mesh platform</span>
+                        <span class="text">Reliable LLM systems (evals, tracing &amp; guardrails)</span>
                     </div>
                     <div class="line l3">
                         <span class="bullet">⏺</span>
-                        <span class="text">AI automations</span>
+                        <span class="text">Rust agent runtimes &amp; native desktop apps (GPUI)</span>
                     </div>
                     <div class="line l4">
                         <span class="bullet">⏺</span>
-                        <span class="text">Speech AI for low-resource languages</span>
+                        <span class="text">Federated data platforms &amp; high-performance quant tooling</span>
                     </div>
                     <div class="line l5">
                         <span class="bullet">⏺</span>
-                        <span class="text">AI agent runtimes (Rust)</span>
+                        <span class="text">Speech AI &amp; NLP for low-resource languages</span>
                     </div>
                     <div class="line l6">
                         <span class="bullet">⏺</span>
-                        <span class="text">AI education &amp; enablement</span>
-                    </div>
-                    <div class="line l7">
-                        <span class="bullet">⏺</span>
-                        <span class="text">High-performance quant tooling</span>
+                        <span class="text">Technical education, workshops &amp; team enablement</span>
                     </div>
                 </div>
             </div>
