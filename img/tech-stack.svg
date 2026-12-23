@@ -31,8 +31,12 @@
                     gap: 12px;
                     margin-bottom: 12px;
                     font-size: 19px;
-                    opacity: 0;
-                    animation: fadeIn 0.3s ease-out forwards;
+                    animation: showCmd 14s linear infinite;
+                }
+                @keyframes showCmd {
+                    0%, 38% { opacity: 0; }
+                    40%, 90% { opacity: 1; }
+                    96%, 100% { opacity: 0; }
                 }
                 .arrow { color: #FF6B35; font-weight: bold; }
                 .command {
@@ -41,28 +45,30 @@
                     border-right: 2px solid #FFD9CC;
                     white-space: nowrap;
                     width: 0;
-                    animation:
-                        typing 0.9s steps(18) 0.2s forwards,
-                        blink 0.75s step-end 0s 2,
-                        hideCursor 0s 1.4s forwards;
+                    animation: typeCmd 14s steps(18) infinite;
                 }
-                @keyframes typing { from { width: 0; } to { width: 16em; } }
-                @keyframes blink { 50% { border-color: transparent; } }
-                @keyframes hideCursor { to { border-color: transparent; } }
+                @keyframes typeCmd {
+                    0%, 39% { width: 0; border-color: #FFD9CC; }
+                    46%, 90% { width: 16em; border-color: transparent; }
+                    96%, 100% { width: 0; border-color: transparent; }
+                }
 
                 .output { display: flex; flex-direction: column; gap: 9px; font-size: 16px; }
-                .line {
-                    display: flex;
-                    gap: 10px;
-                    align-items: flex-start;
-                    opacity: 0;
-                    animation: fadeInUp 0.45s ease-out 1.0s forwards;
-                }
-                .line:nth-child(2) { animation-delay: 1.25s; }
-                .line:nth-child(3) { animation-delay: 1.5s; }
-                .line:nth-child(4) { animation-delay: 1.75s; }
-                .line:nth-child(5) { animation-delay: 2.0s; }
-                .line:nth-child(6) { animation-delay: 2.25s; }
+                .line { display: flex; gap: 10px; align-items: flex-start; }
+                .l1 { animation: r1 14s ease-out infinite; }
+                .l2 { animation: r2 14s ease-out infinite; }
+                .l3 { animation: r3 14s ease-out infinite; }
+                .l4 { animation: r4 14s ease-out infinite; }
+                .l5 { animation: r5 14s ease-out infinite; }
+                .l6 { animation: r6 14s ease-out infinite; }
+
+                @keyframes r1 { 0%, 47% { opacity: 0; transform: translateY(6px); } 50%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
+                @keyframes r2 { 0%, 50% { opacity: 0; transform: translateY(6px); } 53%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
+                @keyframes r3 { 0%, 53% { opacity: 0; transform: translateY(6px); } 56%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
+                @keyframes r4 { 0%, 56% { opacity: 0; transform: translateY(6px); } 59%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
+                @keyframes r5 { 0%, 59% { opacity: 0; transform: translateY(6px); } 62%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
+                @keyframes r6 { 0%, 62% { opacity: 0; transform: translateY(6px); } 65%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
+
                 .bullet { color: #FF6B35; flex-shrink: 0; }
                 .row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
                 .cat-label { color: #6FA8DC; font-weight: 600; font-size: 14px; flex-shrink: 0; }
@@ -85,11 +91,6 @@
                     font-weight: 600;
                     letter-spacing: 0.3px;
                 }
-                @keyframes fadeIn { to { opacity: 1; } }
-                @keyframes fadeInUp {
-                    from { opacity: 0; transform: translateY(8px); }
-                    to { opacity: 1; transform: translateY(0); }
-                }
             </style>
             <div class="container">
                 <div class="terminal-header">
@@ -102,7 +103,7 @@
                     <span class="command">cat tech_stack.txt</span>
                 </div>
                 <div class="output">
-                    <div class="line">
+                    <div class="line l1">
                         <span class="bullet">⏺</span>
                         <span class="row">
                             <span class="cat-label">Languages:</span>
@@ -114,7 +115,7 @@
                             <span class="tag tag-alt">Lua</span>
                         </span>
                     </div>
-                    <div class="line">
+                    <div class="line l2">
                         <span class="bullet">⏺</span>
                         <span class="row">
                             <span class="cat-label">Frameworks:</span>
@@ -124,7 +125,7 @@
                             <span class="tag tag-alt">GPUI</span>
                         </span>
                     </div>
-                    <div class="line">
+                    <div class="line l3">
                         <span class="bullet">⏺</span>
                         <span class="row">
                             <span class="cat-label">Data:</span>
@@ -134,7 +135,7 @@
                             <span class="tag tag-alt">Jupyter</span>
                         </span>
                     </div>
-                    <div class="line">
+                    <div class="line l4">
                         <span class="bullet">⏺</span>
                         <span class="row">
                             <span class="cat-label">Tools:</span>
@@ -143,7 +144,7 @@
                             <span class="tag">Qdrant</span>
                         </span>
                     </div>
-                    <div class="line">
+                    <div class="line l5">
                         <span class="bullet">⏺</span>
                         <span class="row">
                             <span class="cat-label">Docs:</span>
@@ -152,7 +153,7 @@
                             <span class="tag">Typst</span>
                         </span>
                     </div>
-                    <div class="line">
+                    <div class="line l6">
                         <span class="bullet">⏺</span>
                         <span class="row">
                             <span class="cat-label">Focus:</span>
