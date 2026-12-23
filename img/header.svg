@@ -257,6 +257,7 @@
                             <span class="tag">PyTorch</span>
                             <span class="tag tag-alt">FastAPI</span>
                             <span class="tag">Axum</span>
+                            <span class="tag tag-alt">GPUI</span>
                         </span>
                     </div>
                     <div class="line">
