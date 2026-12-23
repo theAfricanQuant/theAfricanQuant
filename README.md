@@ -1,4 +1,8 @@
-![Terminal Header](./img/header.svg?v=7)
+![whoami](./img/whoami.svg?v=1)
+
+![What I Do](./img/what-i-do.svg?v=1)
+
+![Tech Stack](./img/tech-stack.svg?v=1)
 
 
 
