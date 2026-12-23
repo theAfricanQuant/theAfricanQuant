@@ -31,12 +31,12 @@
                     gap: 12px;
                     margin-bottom: 12px;
                     font-size: 19px;
-                    animation: showCmd 24s linear infinite;
+                    animation: showCmd 40s linear infinite;
                 }
                 @keyframes showCmd {
-                    0%, 22.2% { opacity: 0; }
-                    23.3%, 93% { opacity: 1; }
-                    97%, 100% { opacity: 0; }
+                    0%, 7.77% { opacity: 0; }
+                    8.15%, 96.5% { opacity: 1; }
+                    98.5%, 100% { opacity: 0; }
                 }
                 .arrow { color: #FF6B35; font-weight: bold; }
                 .command {
@@ -45,29 +45,29 @@
                     border-right: 2px solid #FFD9CC;
                     white-space: nowrap;
                     width: 0;
-                    animation: typeCmd 24s steps(18) infinite;
+                    animation: typeCmd 40s steps(18) infinite;
                 }
                 @keyframes typeCmd {
-                    0%, 22.8% { width: 0; border-color: #FFD9CC; }
-                    26.8%, 93% { width: 16em; border-color: transparent; }
-                    97%, 100% { width: 0; border-color: transparent; }
+                    0%, 7.98% { width: 0; border-color: #FFD9CC; }
+                    9.38%, 96.5% { width: 16em; border-color: transparent; }
+                    98.5%, 100% { width: 0; border-color: transparent; }
                 }
 
                 .output { display: flex; flex-direction: column; gap: 9px; font-size: 16px; }
                 .line { display: flex; gap: 10px; align-items: flex-start; }
-                .l1 { animation: r1 24s ease-out infinite; }
-                .l2 { animation: r2 24s ease-out infinite; }
-                .l3 { animation: r3 24s ease-out infinite; }
-                .l4 { animation: r4 24s ease-out infinite; }
-                .l5 { animation: r5 24s ease-out infinite; }
-                .l6 { animation: r6 24s ease-out infinite; }
+                .l1 { animation: r1 40s ease-out infinite; }
+                .l2 { animation: r2 40s ease-out infinite; }
+                .l3 { animation: r3 40s ease-out infinite; }
+                .l4 { animation: r4 40s ease-out infinite; }
+                .l5 { animation: r5 40s ease-out infinite; }
+                .l6 { animation: r6 40s ease-out infinite; }
 
-                @keyframes r1 { 0%, 47% { opacity: 0; transform: translateY(6px); } 50%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
-                @keyframes r2 { 0%, 50% { opacity: 0; transform: translateY(6px); } 53%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
-                @keyframes r3 { 0%, 53% { opacity: 0; transform: translateY(6px); } 56%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
-                @keyframes r4 { 0%, 56% { opacity: 0; transform: translateY(6px); } 59%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
-                @keyframes r5 { 0%, 59% { opacity: 0; transform: translateY(6px); } 62%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
-                @keyframes r6 { 0%, 62% { opacity: 0; transform: translateY(6px); } 65%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
+                @keyframes r1 { 0%, 16% { opacity: 0; transform: translateY(6px); } 18%, 95% { opacity: 1; transform: translateY(0); } 98%, 100% { opacity: 0; } }
+                @keyframes r2 { 0%, 17% { opacity: 0; transform: translateY(6px); } 19%, 95% { opacity: 1; transform: translateY(0); } 98%, 100% { opacity: 0; } }
+                @keyframes r3 { 0%, 18% { opacity: 0; transform: translateY(6px); } 20%, 95% { opacity: 1; transform: translateY(0); } 98%, 100% { opacity: 0; } }
+                @keyframes r4 { 0%, 19% { opacity: 0; transform: translateY(6px); } 21%, 95% { opacity: 1; transform: translateY(0); } 98%, 100% { opacity: 0; } }
+                @keyframes r5 { 0%, 20% { opacity: 0; transform: translateY(6px); } 22%, 95% { opacity: 1; transform: translateY(0); } 98%, 100% { opacity: 0; } }
+                @keyframes r6 { 0%, 21% { opacity: 0; transform: translateY(6px); } 23%, 95% { opacity: 1; transform: translateY(0); } 98%, 100% { opacity: 0; } }
 
                 .bullet { color: #FF6B35; flex-shrink: 0; }
                 .row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
