@@ -31,12 +31,12 @@
                     gap: 12px;
                     margin-bottom: 12px;
                     font-size: 19px;
-                    animation: showCmd 14s linear infinite;
+                    animation: showCmd 24s linear infinite;
                 }
                 @keyframes showCmd {
-                    0%, 13% { opacity: 0; }
-                    15%, 90% { opacity: 1; }
-                    96%, 100% { opacity: 0; }
+                    0%, 7.6% { opacity: 0; }
+                    8.8%, 93% { opacity: 1; }
+                    97%, 100% { opacity: 0; }
                 }
                 .arrow { color: #FF6B35; font-weight: bold; }
                 .command {
@@ -45,23 +45,23 @@
                     border-right: 2px solid #FFD9CC;
                     white-space: nowrap;
                     width: 0;
-                    animation: typeCmd 14s steps(17) infinite;
+                    animation: typeCmd 24s steps(17) infinite;
                 }
                 @keyframes typeCmd {
-                    0%, 14% { width: 0; border-color: #FFD9CC; }
-                    21%, 90% { width: 15em; border-color: transparent; }
-                    96%, 100% { width: 0; border-color: transparent; }
+                    0%, 8.2% { width: 0; border-color: #FFD9CC; }
+                    12.2%, 93% { width: 15em; border-color: transparent; }
+                    97%, 100% { width: 0; border-color: transparent; }
                 }
 
                 .output { display: flex; flex-direction: column; gap: 6px; font-size: 16px; }
                 .line { display: flex; gap: 10px; align-items: flex-start; }
-                .l1 { animation: r1 14s ease-out infinite; }
-                .l2 { animation: r2 14s ease-out infinite; }
-                .l3 { animation: r3 14s ease-out infinite; }
-                .l4 { animation: r4 14s ease-out infinite; }
-                .l5 { animation: r5 14s ease-out infinite; }
-                .l6 { animation: r6 14s ease-out infinite; }
-                .l7 { animation: r7 14s ease-out infinite; }
+                .l1 { animation: r1 24s ease-out infinite; }
+                .l2 { animation: r2 24s ease-out infinite; }
+                .l3 { animation: r3 24s ease-out infinite; }
+                .l4 { animation: r4 24s ease-out infinite; }
+                .l5 { animation: r5 24s ease-out infinite; }
+                .l6 { animation: r6 24s ease-out infinite; }
+                .l7 { animation: r7 24s ease-out infinite; }
 
                 @keyframes r1 { 0%, 22% { opacity: 0; transform: translateY(6px); } 25%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
                 @keyframes r2 { 0%, 24% { opacity: 0; transform: translateY(6px); } 27%, 90% { opacity: 1; transform: translateY(0); } 96%, 100% { opacity: 0; } }
