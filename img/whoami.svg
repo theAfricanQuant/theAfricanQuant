@@ -31,25 +31,25 @@
                     gap: 12px;
                     margin-bottom: 12px;
                     font-size: 19px;
-                    animation: showCmd 14s linear infinite;
+                    animation: showCmd 24s linear infinite;
                 }
                 .arrow { color: #FF6B35; font-weight: bold; }
                 .spinner { color: #FF6B35; font-size: 17px; }
                 .spinner::before {
                     content: '⣾';
-                    animation: spinnerLoop 14s linear infinite;
+                    animation: spinnerLoop 24s linear infinite;
                 }
                 @keyframes spinnerLoop {
-                    0%, 2% { content: '⣾'; color: #FF6B35; }
-                    3% { content: '⣽'; color: #FF6B35; }
-                    4% { content: '⣻'; color: #FF6B35; }
-                    5% { content: '⢿'; color: #FF6B35; }
-                    6% { content: '⡿'; color: #FF6B35; }
-                    7% { content: '⣟'; color: #FF6B35; }
-                    8% { content: '⣯'; color: #FF6B35; }
-                    9% { content: '⣷'; color: #FF6B35; }
-                    10%, 92% { content: '✓'; color: #27C93F; }
-                    96%, 100% { content: '⣾'; color: #FF6B35; }
+                    0%, 1.2% { content: '⣾'; color: #FF6B35; }
+                    1.8% { content: '⣽'; color: #FF6B35; }
+                    2.3% { content: '⣻'; color: #FF6B35; }
+                    2.9% { content: '⢿'; color: #FF6B35; }
+                    3.5% { content: '⡿'; color: #FF6B35; }
+                    4.1% { content: '⣟'; color: #FF6B35; }
+                    4.7% { content: '⣯'; color: #FF6B35; }
+                    5.2% { content: '⣷'; color: #FF6B35; }
+                    5.8%, 94% { content: '✓'; color: #27C93F; }
+                    97%, 100% { content: '⣾'; color: #FF6B35; }
                 }
                 .command {
                     color: #FFD9CC;
@@ -57,17 +57,17 @@
                     border-right: 2px solid #FFD9CC;
                     white-space: nowrap;
                     width: 0;
-                    animation: typeCmd 14s steps(6) infinite;
+                    animation: typeCmd 24s steps(6) infinite;
                 }
                 @keyframes showCmd {
                     0% { opacity: 0; }
-                    2%, 90% { opacity: 1; }
-                    96%, 100% { opacity: 0; }
+                    1.2%, 93% { opacity: 1; }
+                    97%, 100% { opacity: 0; }
                 }
                 @keyframes typeCmd {
-                    0%, 1% { width: 0; border-color: #FFD9CC; }
-                    7%, 90% { width: 7em; border-color: transparent; }
-                    96%, 100% { width: 0; border-color: transparent; }
+                    0%, 0.6% { width: 0; border-color: #FFD9CC; }
+                    4.1%, 93% { width: 7em; border-color: transparent; }
+                    97%, 100% { width: 0; border-color: transparent; }
                 }
 
                 .output { display: flex; flex-direction: column; gap: 6px; font-size: 16px; }
@@ -75,12 +75,12 @@
                     display: flex;
                     gap: 10px;
                     align-items: flex-start;
-                    animation: reveal1 14s ease-out infinite;
+                    animation: reveal1 24s ease-out infinite;
                 }
                 @keyframes reveal1 {
-                    0%, 7% { opacity: 0; transform: translateY(6px); }
-                    11%, 90% { opacity: 1; transform: translateY(0); }
-                    96%, 100% { opacity: 0; transform: translateY(0); }
+                    0%, 4.1% { opacity: 0; transform: translateY(6px); }
+                    6.4%, 93% { opacity: 1; transform: translateY(0); }
+                    97%, 100% { opacity: 0; transform: translateY(0); }
                 }
                 .bullet { color: #FF6B35; flex-shrink: 0; }
                 .text { color: #B8B8B8; line-height: 1.6; }
